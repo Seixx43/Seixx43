@@ -1,16 +1,19 @@
-## Hi there 👋
+# Halo, saya Aries Ardyaksa
 
-<!--
-**Seixx43/Seixx43** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Saya membangun aplikasi full-stack dan tertarik pada rekayasa perangkat lunak yang bisa dibuktikan lewat kode: arsitektur yang jelas, validasi yang ketat, dan keputusan teknis yang ditulis alasannya.
 
-Here are some ideas to get you started:
+## Proyek pilihan
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### StrukKu — ekstraktor struk untuk UMKM
+Foto struk menjadi catatan pengeluaran terstruktur yang siap diekspor CSV. Frontend Next.js (JavaScript) → API Go (stdlib `net/http`) → PostgreSQL, dengan ekstraksi AI Gemini vision dan mode contoh berlabel saat API key kosong. Uang disimpan sebagai integer rupiah, hasil ekstraksi selalu ditinjau pengguna sebelum tersimpan.
+→ https://github.com/Seixx43/struk-umkm
+
+### Nusantara Open Trip — booking open trip Indonesia
+Platform booking 8 destinasi wisata Indonesia dengan Next.js App Router + TypeScript. Inti domainnya OOP murni (`Trip`, `TripSchedule`, `PriceCalculator`, `BookingService`), halaman SSG/SSR, dan REST API dengan status 201/400/404/409 yang konsisten.
+→ https://github.com/Seixx43/nusantara-open-trip
+
+### GoatCare — diagnosis awal penyakit kambing (skripsi)
+Aplikasi Android Kotlin + Jetpack Compose, backend Laravel 12 + MySQL, dan layanan model Random Forest terpisah (Python Flask + scikit-learn) lewat REST API. Dilatih pada 500 rekam data, 8 gejala klinis, 6 kelas; akurasi 88,6%. Diagnosis bersifat awal dan tidak menggantikan pemeriksaan dokter hewan.
+
+## Stack yang saya pakai
+TypeScript/JavaScript · Next.js · Go · PostgreSQL · Kotlin/Jetpack Compose · Laravel · Python/scikit-learn · Git
